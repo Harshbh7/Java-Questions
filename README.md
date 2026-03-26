@@ -2,7 +2,7 @@
 
 **Author**: Harsh Sharma
 
-This repository contains solutions to 41 basic Java programming questions. Below are the sample outputs for each program.
+This repository contains solutions to 41 basic Java programming questions. Below are the sample inputs and their outputs for each program.
 
 ---
 
@@ -16,7 +16,8 @@ This repository contains solutions to 41 basic Java programming questions. Below
 
 **Output:**
 ```text
-Enter two numbers: Sum: 15
+Enter two numbers: 
+Sum: 15
 ```
 
 ---
@@ -33,7 +34,8 @@ Enter two numbers: Sum: 15
 
 **Output:**
 ```text
-Enter count of numbers: Enter numbers: 
+Enter count of numbers: 
+Enter numbers: 
 Average: 20.0
 ```
 
@@ -48,7 +50,8 @@ Average: 20.0
 
 **Output:**
 ```text
-Enter radius: Area: 78.53981633974483
+Enter radius: 
+Area: 78.53981633974483
 ```
 
 ---
@@ -63,7 +66,8 @@ Enter radius: Area: 78.53981633974483
 
 **Output:**
 ```text
-Enter base and height: Area: 75.0
+Enter base and height: 
+Area: 75.0
 ```
 
 ---
@@ -77,7 +81,8 @@ Enter base and height: Area: 75.0
 
 **Output:**
 ```text
-Enter temperature in Fahrenheit: Celsius: 37.0
+Enter temperature in Fahrenheit: 
+Celsius: 37.0
 ```
 
 ---
@@ -92,7 +97,8 @@ Enter temperature in Fahrenheit: Celsius: 37.0
 
 **Output:**
 ```text
-Enter two numbers: After swap: a=10, b=5
+Enter two numbers: 
+After swap: a=10, b=5
 ```
 
 ---
@@ -107,7 +113,8 @@ Enter two numbers: After swap: a=10, b=5
 
 **Output:**
 ```text
-Enter two numbers: After swap: a=10, b=5
+Enter two numbers: 
+After swap: a=10, b=5
 ```
 
 ---
@@ -121,7 +128,8 @@ Enter two numbers: After swap: a=10, b=5
 
 **Output:**
 ```text
-Enter basic salary: Net Salary: 84000.0
+Enter basic salary: 
+Net Salary: 84000.0
 ```
 
 ---
@@ -135,7 +143,8 @@ Enter basic salary: Net Salary: 84000.0
 
 **Output:**
 ```text
-Enter a number: 4 is Even.
+Enter a number: 
+4 is Even.
 ```
 
 ---
@@ -149,7 +158,8 @@ Enter a number: 4 is Even.
 
 **Output:**
 ```text
-Enter a number: -5 is Negative.
+Enter a number: 
+-5 is Negative.
 ```
 
 ---
@@ -163,7 +173,8 @@ Enter a number: -5 is Negative.
 
 **Output:**
 ```text
-Enter n: 1 2 3 4 5
+Enter n: 
+1 2 3 4 5
 ```
 
 ---
@@ -177,7 +188,8 @@ Enter n: 1 2 3 4 5
 
 **Output:**
 ```text
-Enter n: 2 4 6 8 10
+Enter n: 
+2 4 6 8 10
 ```
 
 ---
@@ -191,7 +203,8 @@ Enter n: 2 4 6 8 10
 
 **Output:**
 ```text
-Enter n: 1 3 6 10 15
+Enter n: 
+1 3 6 10 15
 ```
 
 ---
@@ -205,7 +218,8 @@ Enter n: 1 3 6 10 15
 
 **Output:**
 ```text
-Enter n: Sum: 15
+Enter n: 
+Sum: 15
 ```
 
 ---
@@ -219,7 +233,8 @@ Enter n: Sum: 15
 
 **Output:**
 ```text
-Enter n: 1 -2 3 -4 5
+Enter n: 
+1 -2 3 -4 5
 ```
 
 ---
@@ -233,7 +248,8 @@ Enter n: 1 -2 3 -4 5
 
 **Output:**
 ```text
-Enter n: Sum of series: 3.5500000000000003
+Enter n: 
+Sum of series: 3.5500000000000003
 ```
 
 ---
@@ -247,7 +263,8 @@ Enter n: Sum of series: 3.5500000000000003
 
 **Output:**
 ```text
-Enter a number: 7 is a Prime number.
+Enter a number: 
+7 is a Prime number.
 ```
 
 ---
@@ -261,7 +278,8 @@ Enter a number: 7 is a Prime number.
 
 **Output:**
 ```text
-Enter a number: Factorial: 120
+Enter a number: 
+Factorial: 120
 ```
 
 ---
@@ -275,7 +293,8 @@ Enter a number: Factorial: 120
 
 **Output:**
 ```text
-Enter n: 0 1 1 2 3
+Enter n: 
+0 1 1 2 3
 ```
 
 ---
@@ -289,7 +308,8 @@ Enter n: 0 1 1 2 3
 
 **Output:**
 ```text
-Enter a number: Sum of digits: 6
+Enter a number: 
+Sum of digits: 6
 ```
 
 ---
@@ -303,7 +323,8 @@ Enter a number: Sum of digits: 6
 
 **Output:**
 ```text
-Enter a number: 121 is a Palindrome.
+Enter a number: 
+121 is a Palindrome.
 ```
 
 ---
@@ -317,7 +338,8 @@ Enter a number: 121 is a Palindrome.
 
 **Output:**
 ```text
-Enter a number: 153 is an Armstrong number.
+Enter a number: 
+153 is an Armstrong number.
 ```
 
 ---
@@ -331,7 +353,8 @@ Enter a number: 153 is an Armstrong number.
 
 **Output:**
 ```text
-Enter a number: Sum of cubes: 36
+Enter a number: 
+Sum of cubes: 36
 ```
 
 ---
@@ -345,7 +368,8 @@ Enter a number: Sum of cubes: 36
 
 **Output:**
 ```text
-Enter a number: 5 x 1 = 5
+Enter a number: 
+5 x 1 = 5
 5 x 2 = 10
 5 x 3 = 15
 5 x 4 = 20
@@ -368,7 +392,8 @@ Enter a number: 5 x 1 = 5
 
 **Output:**
 ```text
-Enter n: 2 3 5 7 11 13 17 19
+Enter n: 
+2 3 5 7 11 13 17 19
 ```
 
 ---
@@ -383,7 +408,8 @@ Enter n: 2 3 5 7 11 13 17 19
 
 **Output:**
 ```text
-Enter n and k: 11 13 17 19
+Enter n and k: 
+11 13 17 19
 ```
 
 ---
@@ -400,7 +426,8 @@ Enter n and k: 11 13 17 19
 
 **Output:**
 ```text
-Enter number of elements: Enter 3 elements: 
+Enter number of elements: 
+Enter 3 elements: 
 Max element: 20
 ```
 
@@ -420,7 +447,8 @@ Max element: 20
 
 **Output:**
 ```text
-Enter number of elements: Enter 5 elements: 
+Enter number of elements: 
+Enter 5 elements: 
 Number of primes: 3
 ```
 
@@ -439,7 +467,8 @@ Number of primes: 3
 
 **Output:**
 ```text
-Enter number of elements: Enter 4 elements: 
+Enter number of elements: 
+Enter 4 elements: 
 Sorted Array: 
 10 20 30 50
 ```
@@ -455,7 +484,8 @@ Sorted Array:
 
 **Output:**
 ```text
-Enter n: Sum of series up to 5 elements: 55
+Enter n: 
+Sum of series up to 5 elements: 55
 ```
 
 ---
@@ -469,7 +499,8 @@ Enter n: Sum of series up to 5 elements: 55
 
 **Output:**
 ```text
-Enter rows:    *
+Enter rows: 
+   *
   ***
  *****
 *******
@@ -486,7 +517,8 @@ Enter rows:    *
 
 **Output:**
 ```text
-Enter rows: 1 
+Enter rows: 
+1 
 1 2 
 1 2 3 
 1 2 3 4
@@ -503,7 +535,8 @@ Enter rows: 1
 
 **Output:**
 ```text
-Enter rows: 1 
+Enter rows: 
+1 
 2 3 
 4 5 6 
 7 8 9 10
@@ -520,7 +553,8 @@ Enter rows: 1
 
 **Output:**
 ```text
-Enter rows: * * * * 
+Enter rows: 
+* * * * 
 * * * 
 * * 
 *
@@ -537,7 +571,8 @@ hello
 
 **Output:**
 ```text
-Enter a string: Reversed: olleh
+Enter a string: 
+Reversed: olleh
 ```
 
 ---
@@ -551,7 +586,8 @@ racecar
 
 **Output:**
 ```text
-Enter a string: It is a palindrome.
+Enter a string: 
+It is a palindrome.
 ```
 
 ---
@@ -565,7 +601,8 @@ hello world
 
 **Output:**
 ```text
-Enter a string: Number of vowels: 3
+Enter a string: 
+Number of vowels: 3
 ```
 
 ---
@@ -580,7 +617,9 @@ world
 
 **Output:**
 ```text
-Enter a string: Enter substring to find: Substring found.
+Enter a string: 
+Enter substring to find: 
+Substring found.
 ```
 
 ---
@@ -599,7 +638,8 @@ Enter a string: Enter substring to find: Substring found.
 
 **Output:**
 ```text
-Enter rows and cols: Enter first matrix: 
+Enter rows and cols: 
+Enter first matrix: 
 Enter second matrix: 
 Sum Matrix: 
 6 8 
@@ -620,7 +660,8 @@ Sum Matrix:
 
 **Output:**
 ```text
-Enter rows and cols: Enter matrix: 
+Enter rows and cols: 
+Enter matrix: 
 Transposed Matrix: 
 1 3 
 2 4
@@ -640,7 +681,8 @@ Transposed Matrix:
 
 **Output:**
 ```text
-Enter size of square matrix (n): Enter matrix: 
+Enter size of square matrix (n): 
+Enter matrix: 
 Sum of diagonals: 25
 ```
 
